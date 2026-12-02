@@ -1,38 +1,38 @@
 {
- "event": "2027 Gdansk Pokémon VGC Regional Championships",
- "event_id": "1000080",
- "date": "2026-11-01",
- "player": "Javier Varela",
+ "event": "2027 Stuttgart Pokémon VGC Regional Championships",
+ "event_id": "1000090",
+ "date": "2026-11-29",
+ "player": "Koen van Cann",
  "team": [
   {
-   "slug": "gholdengo",
-   "name": "Gholdengo",
-   "w": 238
+   "slug": "sneasler",
+   "name": "Sneasler",
+   "w": 300
   },
   {
-   "slug": "excadrill",
-   "name": "Excadrill",
-   "w": 526
+   "slug": "salamencemega",
+   "name": "Salamence-Mega",
+   "w": 642
   },
   {
-   "slug": "tyranitarmega",
-   "name": "Tyranitar-Mega",
-   "w": 454
+   "slug": "raichumegay",
+   "name": "Raichu-Mega-Y",
+   "w": 490
   },
   {
-   "slug": "staraptormega",
-   "name": "Staraptor-Mega",
-   "w": 352
+   "slug": "rillaboom",
+   "name": "Rillaboom",
+   "w": 428
   },
   {
-   "slug": "sinistcha",
-   "name": "Sinistcha",
-   "w": 293
+   "slug": "kingambit",
+   "name": "Kingambit",
+   "w": 294
   },
   {
-   "slug": "milotic",
-   "name": "Milotic",
-   "w": 404
+   "slug": "arcaninehisui",
+   "name": "Arcanine-Hisui",
+   "w": 530
   }
  ]
 }
