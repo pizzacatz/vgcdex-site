@@ -74,8 +74,11 @@ def resolve(mon):
 
 # apiv3: the apiv2 list stopped at Louisville and missed Nice, Puebla and Gdansk (owner, 2026-11-05)
 events = json.loads(fetch('https://www.pokedata.ovh/apiv3/vg/tournaments'))['vg']['data']
-regionals = [t for t in events if 'Regional Championships' in t['name'] and t.get('tournamentStatus') == 'finished'
-             and (t.get('decklists') or 0) > 0 and (t.get('winners') or {}).get('masters')]
+# Done = has a Masters winner and its last day is past. Pokedata's tournamentStatus can stay "running" for days
+# after the final (Stuttgart, 2026-11-29, still "running" on 2026-12-02), so it is not required to be "finished".
+today = __import__('datetime').date.today().isoformat()
+regionals = [t for t in events if 'Regional Championships' in t['name'] and t.get('tournamentStatus') != 'not started'
+             and t['date']['end'] < today and (t.get('decklists') or 0) > 0 and (t.get('winners') or {}).get('masters')]
 regionals.sort(key=lambda t: (t['date']['end'], int((t.get('players') or {}).get('masters') or 0)), reverse=True)
 current = json.load(open(TEAM_JSON)) if os.path.exists(TEAM_JSON) else None
 
