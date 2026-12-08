@@ -1,38 +1,38 @@
 {
- "event": "2027 Stuttgart Pokémon VGC Regional Championships",
- "event_id": "1000090",
- "date": "2026-11-29",
- "player": "Koen van Cann",
+ "event": "2027 Las Vegas Pokémon VGC Regional Championships",
+ "event_id": "1000093",
+ "date": "2026-12-06",
+ "player": "Raghav Malaviya",
  "team": [
-  {
-   "slug": "sneasler",
-   "name": "Sneasler",
-   "w": 300
-  },
-  {
-   "slug": "salamencemega",
-   "name": "Salamence-Mega",
-   "w": 642
-  },
-  {
-   "slug": "raichumegay",
-   "name": "Raichu-Mega-Y",
-   "w": 490
-  },
-  {
-   "slug": "rillaboom",
-   "name": "Rillaboom",
-   "w": 428
-  },
   {
    "slug": "kingambit",
    "name": "Kingambit",
    "w": 294
   },
   {
-   "slug": "arcaninehisui",
-   "name": "Arcanine-Hisui",
-   "w": 530
+   "slug": "garchompmegaz",
+   "name": "Garchomp-Mega-Z",
+   "w": 525
+  },
+  {
+   "slug": "farigiraf",
+   "name": "Farigiraf",
+   "w": 198
+  },
+  {
+   "slug": "torkoal",
+   "name": "Torkoal",
+   "w": 433
+  },
+  {
+   "slug": "delphoxmega",
+   "name": "Delphox-Mega",
+   "w": 375
+  },
+  {
+   "slug": "venusaur",
+   "name": "Venusaur",
+   "w": 540
   }
  ]
 }
